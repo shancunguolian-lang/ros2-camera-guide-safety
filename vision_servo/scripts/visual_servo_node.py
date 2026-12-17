@@ -89,7 +89,7 @@ class VisualServoNode(Node):
         self.state = 'SEARCH'
         self.in_tol_start_time = None
 
-        self.pid_x = PIDController(kp=0.003, ki=0.0002, kd=0.0005, out_limit=0.4)
+        self.pid_x = PIDController(kp=0.004, ki=0.0002, kd=0.0005, out_limit=0.4)
         self.pid_y = PIDController(kp=0.003, ki=0.0002, kd=0.0005, out_limit=0.4)
         self.pid_z = PIDController(kp=0.008, ki=0.0005, kd=0.0010, out_limit=0.5)
 
